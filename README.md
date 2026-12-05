@@ -16,7 +16,7 @@ cuántos pasajeros esperábamos en 2020 y cuántos se perdieron realmente?
 ![Nuestro gráfico](modelo/[nombre-del-grafico].png)
 
 ## 🤖 El modelo
-- **Ruta:** [🌱 Semilla (Sheets) · 🌿 Brote (Python) · 🌳 Árbol]
+- **Ruta: Semilla (Sheets) 
 - **Qué predice:** [...]
 - **Con qué pistas:** [...]
 - **Qué tan bien funciona:** [se equivoca en promedio ___ / su AUC es ___ / su R² es ___]
